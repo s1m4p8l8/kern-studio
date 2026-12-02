@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kern Studio — сайти, дизайн і автоматизація для бізнесу</title>
+  <meta name="description" content="Kern Studio — сайти, лендинги, дизайн і Telegram-боти для бізнесу. Точність, що продає.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Inter+Tight:wght@800;900&family=Manrope:wght@200;300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти до змісту</a>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Kern Studio">
+        <span class="logo__mark">KERN</span><span class="logo__sub">studio</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#services" class="nav__link" data-i18n="nav.services">Послуги</a>
+        <a href="#build" class="nav__link" data-i18n="nav.build">Конфігуратор</a>
+        <a href="#process" class="nav__link" data-i18n="nav.process">Процес</a>
+        <a href="#works" class="nav__link" data-i18n="nav.works">Роботи</a>
+        <a href="#faq" class="nav__link" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" class="btn btn--primary nav__cta" data-i18n="cta.discuss">Обговорити проєкт</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn" data-lang="uk" aria-pressed="true">UA</button>
+          <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Сайти · Дизайн · Автоматизація</p>
+          <h1 class="hero__title reveal">
+            <span data-i18n="hero.title1">Сайти,</span>
+            <span data-i18n="hero.title2">що продають</span>
+          </h1>
+          <p class="hero__tagline reveal" data-i18n="hero.tagline">Точність, що продає.</p>
+          <p class="hero__text reveal" data-i18n="hero.text">Створюю сайти, дизайн і Telegram-ботів, які приводять клієнтів і самі обробляють заявки — поки ви займаєтесь бізнесом.</p>
+          <div class="hero__actions reveal">
+            <a href="#contact" class="btn btn--primary" data-i18n="cta.discuss">Обговорити проєкт</a>
+            <a href="#build" class="btn btn--ghost" data-i18n="cta.build">Зібрати свій проєкт</a>
+          </div>
+        </div>
+        <div class="hero__band reveal" aria-hidden="true">
+          <span class="hero__band-text">KERN</span>
+          <span class="hero__band-meta">STUDIO · 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="marquee">Лендинги ✦ Корпоративні сайти ✦ Банери ✦ Оформлення соцмереж ✦ Telegram-боти ✦ Автоматизація заявок ✦</span>
+        <span data-i18n="marquee">Лендинги ✦ Корпоративні сайти ✦ Банери ✦ Оформлення соцмереж ✦ Telegram-боти ✦ Автоматизація заявок ✦</span>
+      </div>
+    </div>
+
+    <!-- ===== Services ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2 class="section__title" data-i18n="services.title">Послуги</h2>
+          <p class="section__lead" data-i18n="services.lead">Усе, що потрібно бізнесу, щоб виглядати професійно в інтернеті й отримувати заявки.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <h3 class="service__title" data-i18n="services.s1.title">Сайти та лендинги</h3>
+            <p class="service__text" data-i18n="services.s1.text">Від односторінкового лендингу під рекламу до повноцінного сайту компанії.</p>
+            <ul class="service__list">
+              <li data-i18n="services.s1.l1">Лендинги під рекламу та акції</li>
+              <li data-i18n="services.s1.l2">Сайти-візитки та корпоративні сайти</li>
+              <li data-i18n="services.s1.l3">Адаптив під смартфони та планшети</li>
+              <li data-i18n="services.s1.l4">Базове SEO та швидке завантаження</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <h3 class="service__title" data-i18n="services.s2.title">Дизайн</h3>
+            <p class="service__text" data-i18n="services.s2.text">Візуал, який робить бренд впізнаваним і виділяє серед конкурентів.</p>
+            <ul class="service__list">
+              <li data-i18n="services.s2.l1">Рекламні банери</li>
+              <li data-i18n="services.s2.l2">Оформлення соцмереж</li>
+              <li data-i18n="services.s2.l3">UI-дизайн сайтів</li>
+              <li data-i18n="services.s2.l4">Візуальний стиль бренду</li>
+            </ul>
+          </article>
+
+          <article class="service service--accent reveal">
+            <span class="service__num">03</span>
+            <h3 class="service__title" data-i18n="services.s3.title">Боти та автоматизація</h3>
+            <p class="service__text" data-i18n="services.s3.text">Заявки з сайту миттєво потрапляють вам у Telegram — без ручної роботи.</p>
+            <ul class="service__list">
+              <li data-i18n="services.s3.l1">Telegram-боти для заявок і запису</li>
+              <li data-i18n="services.s3.l2">Автовідповіді клієнтам</li>
+              <li data-i18n="services.s3.l3">Інтеграція з таблицями та CRM</li>
+              <li data-i18n="services.s3.l4">Сповіщення про нові замовлення</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Build: configurator + quiz ===== -->
+    <section class="section section--graphite" id="build">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2 class="section__title" data-i18n="build.title">Збери свій проєкт</h2>
+          <p class="section__lead" data-i18n="build.lead">Оберіть тип і модулі — і одразу побачите рівень проєкту та терміни. Не впевнені? Дайте відповідь на 5 питань, і я підберу оптимальний білд.</p>
+        </div>
+        <div class="builder reveal" id="builder" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== Why ===== -->
+    <section class="section section--burgundy" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num section__num--light">03</span>
+          <h2 class="section__title" data-i18n="why.title">Чому Kern</h2>
+          <p class="section__lead section__lead--light" data-i18n="why.lead">Кернінг — це відстань між літерами, яку помічають лише професіонали. Але без неї текст розвалюється. Так само я працюю з вашим проєктом.</p>
+        </div>
+
+        <div class="why">
+          <div class="why__item reveal">
+            <h3 class="why__title" data-i18n="why.w1.title">Прямий контакт</h3>
+            <p class="why__text" data-i18n="why.w1.text">Ви спілкуєтесь напряму з тим, хто робить ваш проєкт. Без менеджерів і зіпсованого телефону.</p>
+          </div>
+          <div class="why__item reveal">
+            <h3 class="why__title" data-i18n="why.w2.title">Сайт, що працює</h3>
+            <p class="why__text" data-i18n="why.w2.text">Не просто гарна сторінка, а система: сайт приймає заявку, бот повідомляє вас миттєво.</p>
+          </div>
+          <div class="why__item reveal">
+            <h3 class="why__title" data-i18n="why.w3.title">Унікальний дизайн</h3>
+            <p class="why__text" data-i18n="why.w3.text">Жодних шаблонів. Кожен проєкт створюється під ваш бізнес і вашу аудиторію.</p>
+          </div>
+          <div class="why__item reveal">
+            <h3 class="why__title" data-i18n="why.w4.title">Чіткі терміни</h3>
+            <p class="why__text" data-i18n="why.w4.text">Зрозумілий план і дедлайни ще до старту. Ви завжди знаєте, на якому етапі проєкт.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Process ===== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">04</span>
+          <h2 class="section__title" data-i18n="process.title">Процес</h2>
+          <p class="section__lead" data-i18n="process.lead">П’ять кроків від ідеї до запущеного проєкту.</p>
+        </div>
+
+        <ol class="process">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title" data-i18n="process.p1.title">Заявка</h3>
+            <p class="step__text" data-i18n="process.p1.text">Ви описуєте задачу — я відповідаю протягом дня.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3 class="step__title" data-i18n="process.p2.title">Бриф і план</h3>
+            <p class="step__text" data-i18n="process.p2.text">Уточнюємо цілі, структуру, терміни та вартість.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3 class="step__title" data-i18n="process.p3.title">Дизайн</h3>
+            <p class="step__text" data-i18n="process.p3.text">Створюю макет і доводжу його до ідеалу разом з вами.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3 class="step__title" data-i18n="process.p4.title">Розробка</h3>
+            <p class="step__text" data-i18n="process.p4.text">Верстка, анімації, форми, боти — і перевірка на всіх пристроях.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">05</span>
+            <h3 class="step__title" data-i18n="process.p5.title">Запуск</h3>
+            <p class="step__text" data-i18n="process.p5.text">Публікую сайт, підключаю домен і залишаюсь на зв’язку.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Works (placeholder) ===== -->
+    <section class="section section--graphite" id="works">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">05</span>
+          <h2 class="section__title" data-i18n="works.title">Роботи</h2>
+          <p class="section__lead" data-i18n="works.lead">Кейси та концепт-проєкти зовсім скоро з’являться тут.</p>
+        </div>
+
+        <div class="works">
+          <div class="work work--soon reveal">
+            <span class="work__tag" data-i18n="works.soon">Скоро</span>
+            <span class="work__index">01</span>
+          </div>
+          <div class="work work--soon reveal">
+            <span class="work__tag" data-i18n="works.soon">Скоро</span>
+            <span class="work__index">02</span>
+          </div>
+          <div class="work work--soon reveal">
+            <span class="work__tag" data-i18n="works.soon">Скоро</span>
+            <span class="work__index">03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Game: Kern it ===== -->
+    <section class="section" id="game">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">06</span>
+          <h2 class="section__title">Kern it</h2>
+          <p class="section__lead" data-i18n="game.lead">Перевірте своє око дизайнера: вирівняйте відстані між літерами так, щоб слово виглядало ідеально. Три слова — один результат.</p>
+        </div>
+
+        <div class="game reveal" id="kern-game">
+          <div class="game__top">
+            <span class="game__round" id="game-round"></span>
+            <span class="game__score" id="game-score"></span>
+          </div>
+          <div class="game__stage" id="game-stage" role="group" aria-labelledby="game-hint"></div>
+          <p class="game__hint" id="game-hint" data-i18n="game.hint">Перетягуйте літери мишкою чи пальцем або виберіть літеру і рухайте клавішами ← →</p>
+          <div class="game__actions" id="game-actions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section__head reveal">
+          <span class="section__num">07</span>
+          <h2 class="section__title">FAQ</h2>
+          <p class="section__lead" data-i18n="faq.lead">Відповіді на часті питання.</p>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary data-i18n="faq.q1">Скільки коштує сайт?</summary>
+            <p data-i18n="faq.a1">Залежить від обсягу та функцій. Після короткого брифу ви отримаєте точну оцінку — безкоштовно і без зобов’язань.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary data-i18n="faq.q2">Скільки часу займає розробка?</summary>
+            <p data-i18n="faq.a2">Лендинг — зазвичай від 5 робочих днів, багатосторінковий сайт — від 2 тижнів. Точні терміни фіксуємо до старту.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary data-i18n="faq.q3">Що потрібно від мене?</summary>
+            <p data-i18n="faq.a3">Опис бізнесу, побажання і, за наявності, логотип та фото. Якщо чогось немає — допоможу створити.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary data-i18n="faq.q4">Чи працюєте з клієнтами з інших країн?</summary>
+            <p data-i18n="faq.a4">Так. Працюю віддалено, спілкуюсь українською та англійською.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary data-i18n="faq.q5">Чи можна змінювати сайт після запуску?</summary>
+            <p data-i18n="faq.a5">Так. Можу навчити вас редагувати контент самостійно або взяти підтримку сайту на себе.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <span class="section__num section__num--light">08</span>
+          <h2 class="contact__title" data-i18n="contact.title">Обговоримо ваш проєкт?</h2>
+          <p class="contact__lead" data-i18n="contact.lead">Залиште заявку — відповім протягом дня з ідеями та орієнтовною вартістю.</p>
+          <ul class="contact__links">
+            <li><span data-i18n="contact.telegram">Telegram</span><a data-contact="telegram" href="https://t.me/veiloron00">@veiloron00</a></li>
+            <li><span>Email</span><a data-contact="email" href="mailto:nisyaknoga@gmail.com">nisyaknoga@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label" data-i18n="form.name">Ім’я</span>
+              <input type="text" name="name" autocomplete="name" required data-i18n-placeholder="form.namePh" placeholder="Олександр">
+              <span class="field__error" data-i18n="form.errName">Вкажіть ім’я</span>
+            </label>
+            <label class="field">
+              <span class="field__label" data-i18n="form.contact">Telegram або телефон</span>
+              <input type="text" name="contact" autocomplete="tel" required data-i18n-placeholder="form.contactPh" placeholder="@username або +380…">
+              <span class="field__error" data-i18n="form.errContact">Вкажіть, як з вами зв’язатися</span>
+            </label>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field__label" data-i18n="form.service">Що потрібно?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="service" value="site"><span data-i18n="form.svc1">Сайт / лендинг</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="design"><span data-i18n="form.svc2">Дизайн</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="bot"><span data-i18n="form.svc3">Бот / автоматизація</span></label>
+              <label class="chip"><input type="checkbox" name="service" value="other"><span data-i18n="form.svc4">Інше</span></label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span class="field__label" data-i18n="form.message">Коротко про задачу</span>
+            <textarea name="message" rows="4" data-i18n-placeholder="form.messagePh" placeholder="Наприклад: лендинг для кав’ярні з онлайн-бронюванням"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn--light form__submit" data-i18n="form.submit">Надіслати заявку</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo" aria-label="Kern Studio">
+        <span class="logo__mark">KERN</span><span class="logo__sub">studio</span>
+      </a>
+      <p class="footer__tagline" data-i18n="hero.tagline">Точність, що продає.</p>
+      <p class="footer__copy">© <span id="year">2026</span> Kern Studio</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/configurator.js"></script>
+  <script src="js/kern-game.js"></script>
+</body>
+</html>
